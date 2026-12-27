@@ -5,6 +5,13 @@ An end-to-end Data Science and interactive
 content intelligence dashboard built with Python,
 Pandas, Plotly and Streamlit.
 
+## Live Demo
+
+🚀 [Launch Netflix Insights Dashboard](https://netflix-insights-aqpgrcyplt3tbd9kefwp3f.streamlit.app/)
+
+Explore the interactive dashboard with dynamic filters, 
+geographic insights, content analytics and advanced search.
+
 ## Overview
 
 Netflix Insights transforms historical Netflix
